@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Clientes</title>
+</head>
+<body>
+  <h1>Clientes</h1>
+
+  <form id="formCliente">
+    <label>
+      Nome:
+      <input id="cli-nome" required>
+    </label><br>
+
+    <label>
+      E-mail:
+      <input id="cli-email" type="email" required>
+    </label><br>
+
+    <button type="button" id="btnSalvarCliente">Cadastrar</button>
+  </form>
+
+  <ul id="listaClientes"></ul>
+
+  <!-- JS principal co ES Modules -->
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
